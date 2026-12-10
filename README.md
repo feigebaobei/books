@@ -1,0 +1,74 @@
+context
+- 百科
+  - 戒淫系列
+  - 《中庸》洞见 中英文对照本 (杜维明著 段德智译) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 赤脚医生手册(吉林版) (吉林省《赤脚医生手册》编写组) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 大义觉迷录
+  - 黄帝内经使用手册 (黄帝内经使用手册.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 江湖丛谈 (连阔如 著贾建国 整理连丽如 整理李滨声 绘图) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 军地两用人才之友 (沈阳军区政治部研究室) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 逻辑学基本知识 (武汉大学哲学系逻辑教研室编) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 事林广记
+  - 数书九章新释 (（宋）秦九韶原著；王守义著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 太平广记 ([宋] 李昉 等编  高光, 王小克 主编) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 中国历代状元传略 (侯福兴) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 
+- 冀教版数学
+- 架构
+- 密码
+- 前端
+  - 编写可维护的JavaScript (扎卡斯) (Z-Library)
+- 人教版化学
+- 人教版物理
+- 算法
+  - 算法竞赛入门经典
+  - hello-algo_1.3.0_zh_javascript
+- 文学
+  - 先秦诸子系年
+  - 古代文学理论研究（第四十七辑）古典诗文的经纬 (胡晓明) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 郭店楚墓竹简 太一生水 鲁穆公问子思 (荆门市博物馆编著, 荊門市博物館編著 , 《簡帛書法選》編輯組, 荊門市博物館 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 金榜题名中国历代状元文章精选 (牛宏岩 编注) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 孔子家语 (国轩 王, 秀梅译注 王) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 李默斋 (辟径集) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 历代状元文章汇编 (洪钧) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 论语新解
+  - 尚书 (王世舜,王翠叶) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 易纬 诗纬 礼纬 乐纬 (黄〓辑, Pdg2Pic, 黄爽辑) (z-library.sk, 1lib.sk, z-lib.sk)
+- 物联网
+- 阴阳
+  - 《二十四山龙图经、八字秘书、江湖口诀》44筒子页
+  - 《二十四山总论（内外两向）》105页双面
+  - 《山论堪舆占书》山论和日子地理书+53筒子页
+  - 八宅明镜 (（唐）杨筠松著) (z-library.sk, 1lib.sk, z-lib.sk).pdf
+  - 八字明通赋评注 (李铁笔) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 道藏 第一册 (道藏编者) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 地理人子须知 (地理人子须知.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 地理正宗 (周文铮, 王振驹, 钟琳, 李乃龙 (注译）) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 风水心得 黄帝宅经 (张述任著, 张述任著 , 张怡鹤绘, 张述任, 张怡鹤) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 古籍木版宅经-葬书-葬经-葬经翼_清晰_-_Unknown_-_z-library.sk_-1lib.sk_-z-lib.sk_
+  - 鬼学全书 (徐华龙) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 河洛精蘊 第 1 冊 (（清）江慎修 ／ 江永 （1681～1762）) (z-library.sk, 1lib.sk, z-lib.sk).pdf
+  - 绘图雪心赋 (Pdg2Pic, （唐）卜应天著；陈明，李非注译) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 金锁玉关-宋国元 (金锁玉关-宋国元.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 兰台妙选评注 万民英
+  - 六壬经纬
+  - 龙凤图典 第2版 (蔡易安编著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 峦头精义 李默斋 简体版 (李默斋) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 民间性巫术 (宋兆麟) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 神相铁关刀 文白对照 足本全译 (佚名著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 图解国学22-图解《葬书》 (Administrator) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 图注发微论 (（宋）蔡元定著；杨金固点校；刘保同主编, (宋)蔡元定著 , 杨金国点校, 蔡元定 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 性命圭旨 ([明] 尹真人高弟) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 易学应用之研究 第2辑 (陈立夫主编, Pdg2Pic) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 阴符经集释 (黄帝 伊尹) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 阴阳五要奇书：郭氏元经、璇玑经、阳明按素、佐元直指、三白宝海、八宅明镜 上 (（晋）郭璞等著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 袁天罡 - 演禽三世相卷（上） (袁天罡 - 演禽三世相卷（上）.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 云笈七签 (张君房) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 造命宗镜集
+  - 增补玉匣记 (（晋）许真人著, (晋)许真人著 , 杨金国点校, 许真人, 杨金国 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 正宗《三僚杨公地理秘诀》239筒子页
+  - 周易辞典 (吕绍纲, zhu bian Lü Shaogang etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+- 英语
+- 政治
+- ai
+  - 机器学习
