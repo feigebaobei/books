@@ -11,8 +11,13 @@ context
   - 事林广记
   - 数书九章新释 (（宋）秦九韶原著；王守义著) (z-library.sk, 1lib.sk, z-lib.sk)
   - 太平广记 ([宋] 李昉 等编  高光, 王小克 主编) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 演禽正传 (玄阳) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 野叟曝言-_夏敬渠_-_z-library.sk_-1lib.sk_-z-lib.sk_
+  - 幽冥录（简体中文版） 中华传世珍藏古典文库 (刘义庆) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 幽冥录（简体中文版） 中华传世珍藏古典文库 (刘义庆) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 元赵孟？小楷《高上大洞玉经》 (（元）赵孟？书, WEN ZHENG MING SHU, 祝允明, 1460-1526 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 知道几句三字经【仇鹿鸣、罗振宇、谌旭彬诚意推荐！著名文史作者刘勃，详解《三字经》诸多有趣的典故。遍数蒙学读本的利弊得失，帮助父母更... (z-library.sk, 1lib.sk, z-lib.sk)
   - 中国历代状元传略 (侯福兴) (z-library.sk, 1lib.sk, z-lib.sk)
-  - 
 - 冀教版数学
 - 架构
 - 密码
