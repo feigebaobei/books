@@ -18,11 +18,28 @@ context
   - 元赵孟？小楷《高上大洞玉经》 (（元）赵孟？书, WEN ZHENG MING SHU, 祝允明, 1460-1526 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
   - 知道几句三字经【仇鹿鸣、罗振宇、谌旭彬诚意推荐！著名文史作者刘勃，详解《三字经》诸多有趣的典故。遍数蒙学读本的利弊得失，帮助父母更... (z-library.sk, 1lib.sk, z-lib.sk)
   - 中国历代状元传略 (侯福兴) (z-library.sk, 1lib.sk, z-lib.sk)
+- 佛道
+  - 大乘離文字普光明藏經 - 维基文库，自由的图书馆
+  - 大义觉迷录 (（清）雍正皇帝著, 雍正
+  - 地母普化真经 (by5508) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 七真因果传(繁体版) (BookDNA中国古典丛书) ([清]黄永亮) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 三世因果经解说多行善事多积福 (邵伟华著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 诗经精义 春秋精义 (（清）黄淦纬编著；杨刚，陈辉责任编辑, 王长喜主编 , 硕士研究生入学考试命题研究组编 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 太乙金华宗旨 (吕洞宾) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 阴符经 (黄帝撰；尹喜撰；庚桑楚撰, 舊題黄帝撰 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 玉照定真经 (郭璞撰) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 枕中记 (孔圣真本) (z-library.sk, 1lib.sk, z-lib.sk)
+  - taiyijinhuazongzhi
 - 冀教版数学
 - 架构
+  - 全国计算机技术与软件专业技术资格（水平）考试
+  - 系统论、信息论、控制论与现代科学方法论 (魏宏森，北京自然辨证法研究会，北京系统信息控制科学研究会编) (z-library.sk, 1lib.sk, z-lib.sk)
+  - Building Microservices - Designing Fine-Grained Systems
 - 密码
 - 前端
   - 编写可维护的JavaScript (扎卡斯) (Z-Library)
+- 区块链
+  - 区块链基础知识25讲（区块链不难懂！25个小知识看懂中本聪发明全过程！了解区块链的底层运行逻辑！无需计算机科学、数学、程序设计、密码学知... (z-library.sk, 1lib.sk, z-lib.sk)
 - 人教版化学
 - 人教版物理
 - 算法
@@ -30,50 +47,133 @@ context
   - hello-algo_1.3.0_zh_javascript
 - 文学
   - 先秦诸子系年
+  - 《大学》《中庸》批注 (南开大学中文系一九七二级工农兵学员注释) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 《道德悬解》合订本附四库提要_黄元御（57页）
+  - 帛书老子(中华经典名著全本全注全译) (张松辉) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 春秋公羊传 (Administrator) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 春秋氏族谱 上 唐虞商周谱系图 (（清）陈厚耀撰) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 春秋纬 (黄奭) (z-library.sk, 1lib.sk, z-lib.sk)
   - 古代文学理论研究（第四十七辑）古典诗文的经纬 (胡晓明) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 关尹子 (尹喜撰) (z-library.sk, 1lib.sk, z-lib.sk)
   - 郭店楚墓竹简 太一生水 鲁穆公问子思 (荆门市博物馆编著, 荊門市博物館編著 , 《簡帛書法選》編輯組, 荊門市博物館 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 郭店老子与太一生水 (邢文主编) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 海奧華預言(張嘉怡翻譯_種參審校_繁体版本) (米歇•戴斯馬克特(Michel Desmarquet), 張嘉怡譯) (Michel Desmarquet) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 黄庭经 (Administrator) (z-library.sk, 1lib.sk, z-lib.sk)
   - 金榜题名中国历代状元文章精选 (牛宏岩 编注) (z-library.sk, 1lib.sk, z-lib.sk)
   - 孔子家语 (国轩 王, 秀梅译注 王) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 孔子y () (z-library.sk, 1lib.sk, z-lib.sk)
+  - 老子乙本及卷前古佚书 马王堆汉墓帛书 (《马王堆汉墓帛书》整理小组) (z-library.sk, 1lib.sk, z-lib.sk)
   - 李默斋 (辟径集) (z-library.sk, 1lib.sk, z-lib.sk)
   - 历代状元文章汇编 (洪钧) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 论衡 (Administrator) (z-library.sk, 1lib.sk, z-lib.sk)
   - 论语新解
+  - 钱穆国学作品集（套装共十册） (钱穆 [钱穆]) (z-library.sk, 1lib.sk, z-lib.sk)
   - 尚书 (王世舜,王翠叶) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 尚书纬 河图 洛书 (黄奭) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 四部丛刊三编 子部 文始真经 通玄真经 新雕洞云真经 (（周）尹喜，辛钘，庚桑楚撰) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 四大门[历史与社会·经典重刊] (李慰祖著； 周星补编（北京大学出版社2011年）) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 四库全书本《青囊奥语》初解-_刘轶-著_-_z-library.sk_-1lib.sk_-z-lib.sk_
+  - 素书（中华经典名著全本全注全译丛书） (张景；张松辉 译注) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 孙子算经 (（唐）李淳风注释) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 纬书集成 （下册） (中村璋八 安居香山) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 纬书集成 （中册) (unknown) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 纬书集成（上） (安居香山，中村璋八) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 周礼 (（西周）姬旦著；钱玄等注译, 钱玄等注译, 钱玄, 钱兴奇, 王华宝 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
   - 易纬 诗纬 礼纬 乐纬 (黄〓辑, Pdg2Pic, 黄爽辑) (z-library.sk, 1lib.sk, z-lib.sk)
 - 物联网
+  - 完美图解物联网IoT实操 ESP8266 Arduino，Cordova物联网移动App，JavaScript微控制器编程 (完美图解物联网IoT) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 物联网架构设计实战 从云端到传感器 ([美] 佩里·莱亚(Perry Lea),陈凯 译) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 物联网智能家居平台DIY Arduino+物联网云平台+手机+微信 (温江涛，张煜编著, 温江涛, 张煜编著, 张煜, Zhang yu, 温江涛) (z-library.sk, 1lib.sk, z-lib.sk)
+  - JavaScript物联网硬件编程 (Pdg2Pic etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 
 - 阴阳
+  - 《地理五决》古籍 (柯易阳 编辑) (z-library.sk, 1lib.sk, z-lib.sk)
   - 《二十四山龙图经、八字秘书、江湖口诀》44筒子页
   - 《二十四山总论（内外两向）》105页双面
+  - 《九天玄女青囊海角经》 (《九天玄女青囊海角经》.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
   - 《山论堪舆占书》山论和日子地理书+53筒子页
+  - 《杨公地理千金真妙诀》共134个双面（134页）
   - 八宅明镜 (（唐）杨筠松著) (z-library.sk, 1lib.sk, z-lib.sk).pdf
   - 八字明通赋评注 (李铁笔) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 八字提要 (韦千里) (z-library.sk, 1lib.sk, z-lib.sk)
   - 道藏 第一册 (道藏编者) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 地理《发微论》-[宋]蔡元定撰 (地理《发微论》-[宋]蔡元定撰.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 地理辩证 (蒋大鸿) (z-library.sk, 1lib.sk, z-lib.sk)
   - 地理人子须知 (地理人子须知.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
   - 地理正宗 (周文铮, 王振驹, 钟琳, 李乃龙 (注译）) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 滴天髓 ([宋]京图 撰 [明]刘伯温 注) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 洞玄子 (11) (z-library.sk, 1lib.sk, z-lib.sk)
   - 风水心得 黄帝宅经 (张述任著, 张述任著 , 张怡鹤绘, 张述任, 张怡鹤) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 冯化成：移神换将 320页 (tungxdbt) (z-library.sk, 1lib.sk, z-lib.sk)
   - 古籍木版宅经-葬书-葬经-葬经翼_清晰_-_Unknown_-_z-library.sk_-1lib.sk_-z-lib.sk_
+  - 广玉匣记 () (z-library.sk, 1lib.sk, z-lib.sk)
+  - 鬼谷遗文 (鬼谷子) (z-library.sk, 1lib.sk, z-lib.sk)
   - 鬼学全书 (徐华龙) (z-library.sk, 1lib.sk, z-lib.sk)
-  - 河洛精蘊 第 1 冊 (（清）江慎修 ／ 江永 （1681～1762）) (z-library.sk, 1lib.sk, z-lib.sk).pdf
+  - 海岛算经 (刘徽撰；李淳风注) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 河洛精蕴 (（清）江慎修著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 河洛精蘊 第 1 冊 (（清）江慎修 ／ 江永 （1681～1762）) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 河图洛书 (河图洛书.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 皇极经世书 (柯易阳 整理) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 黄帝内经倪海厦注解版 下册 (古聖先賢, 倪海厦, 中華傳統文化, 中医四部经典, 中医医案, 中医学习) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 黄帝内经倪海厦注释版 上册 (古聖先賢, 倪海厦, 中華傳統文化, 中医四部经典, 中医医案, 中医学习) (z-library.sk, 1lib.sk, z-lib.sk
   - 绘图雪心赋 (Pdg2Pic, （唐）卜应天著；陈明，李非注译) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 解读《地母经》 (许钦彬著, 許欽彬 (經濟, 山東克拉瑪依市), Xu Qinbin zhu) (z-library.sk, 1lib.sk, z-lib.sk)
   - 金锁玉关-宋国元 (金锁玉关-宋国元.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 晉 郭璞 《葬经》全集 (Victor) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 精选命理约言 (清)陈素庵原著 韦氏命苑 ((清)陈素庵原著,(民)韦千里整理) (z-library.sk, 1lib.sk, z-lib.sk
   - 兰台妙选评注 万民英
+  - 李虚中命书 (李虚中注) (z-library.sk, 1lib.sk, z-lib.sk)
   - 六壬经纬
   - 龙凤图典 第2版 (蔡易安编著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 鲁班全书(古典真本).扫描版 (方方灵 点校) (z-library.sk, 1lib.sk, z-lib.sk)
   - 峦头精义 李默斋 简体版 (李默斋) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 罗经透解 (zhou) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 珞琭子三命消息赋注 (徐子平撰) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 梅花易数 (柯易阳 整理) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 密洛陀 瑶族创世古歌 (广西民间文学研究会搜集，莎汉整理) (z-library.sk, 1lib.sk, z-lib.sk)
   - 民间性巫术 (宋兆麟) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 青囊奥语 (foy) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 青囊经 (柯易阳 整理) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 青囊经 (foy) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 青乌序 (赖布衣  著  柯易阳 整理) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 穷通宝鉴 (穷通宝鉴.txt) (z-library.sk, 1lib.sk, z-lib.sk).txt>) 
+  - 穷通宝鉴栏江网评注 (梁湘润) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 三命通会 ([明]万明英 撰  陈明  王胜恩 注释) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 三世因果经 (三世因果经.txt) (z-library.sk, 1lib.sk, z-lib.sk).txt>) 
+  - 神峰通考 (张楠) (z-library.sk, 1lib.sk, z-lib.sk).pdf>)
   - 神相铁关刀 文白对照 足本全译 (佚名著) (z-library.sk, 1lib.sk, z-lib.sk)
   - 图解国学22-图解《葬书》 (Administrator) (z-library.sk, 1lib.sk, z-lib.sk)
   - 图注发微论 (（宋）蔡元定著；杨金固点校；刘保同主编, (宋)蔡元定著 , 杨金国点校, 蔡元定 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 推背图 (袁天罡 李淳风 著 金圣叹 序) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 星平会海 上 (明·武当山月金山人著) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 星平会海 下 (明·武当山月金山人著) (z-library.sk, 1lib.sk, z-lib.sk).pdf>)
   - 性命圭旨 ([明] 尹真人高弟) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 杨公三元秘传 (杨公三元秘传.pdf) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 易纬 解释易经 (（东汉）郑玄注；常秉义编, (东汉)郑玄注 , 常秉义编, 郑玄, 常秉义, 鄭玄 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 易纬通卦验 (郑玄注 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf>)
   - 易学应用之研究 第2辑 (陈立夫主编, Pdg2Pic) (z-library.sk, 1lib.sk, z-lib.sk)
   - 阴符经集释 (黄帝 伊尹) (z-library.sk, 1lib.sk, z-lib.sk)
   - 阴阳五要奇书：郭氏元经、璇玑经、阳明按素、佐元直指、三白宝海、八宅明镜 上 (（晋）郭璞等著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 渊海子平
   - 袁天罡 - 演禽三世相卷（上） (袁天罡 - 演禽三世相卷（上）.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
   - 云笈七签 (张君房) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 云笈七签（全）.txt
+  - 葬书 (Administrator) (z-library.sk, 1lib.sk, z-lib.sk).pdf>) 
+  - 葬书易悟二卷（第二册卷下）（136页）.pdf) 
+  - 葬书易悟二卷（第一册卷上）（92页）.pdf) 
+  - 造化元钥评注 (清·徐乐吾) (z-library.sk, 1lib.sk, z-lib.sk).pdf>)
   - 造命宗镜集
   - 增补玉匣记 (（晋）许真人著, (晋)许真人著 , 杨金国点校, 许真人, 杨金国 etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 宅经 (Administrator) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 宅经-[旧题]黄帝撰 (宅经-[旧题]黄帝撰.pdf) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 珍本祝由十三科 (李海峰 (磨镜居士) 編) (z-library.sk, 1lib.sk, z-lib.sk)
   - 正宗《三僚杨公地理秘诀》239筒子页
   - 周易辞典 (吕绍纲, zhu bian Lü Shaogang etc.) (z-library.sk, 1lib.sk, z-lib.sk)
+  - 子平真诠原本
+  - 子平真铨（民国12年珍藏版） (沈孝瞻) (Z-Library)
 - 英语
 - 政治
+  - 陈赓同志在上海 在中央特科的斗争经历 (穆欣著) (z-library.sk, 1lib.sk, z-lib.sk)
+  - ……
 - ai
   - 机器学习
